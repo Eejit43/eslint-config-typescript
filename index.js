@@ -48,7 +48,6 @@ export default defineConfig(
                         was: true,
                         were: true,
                         did: true,
-                        does: true,
                         will: true,
                         requires: true,
                     },

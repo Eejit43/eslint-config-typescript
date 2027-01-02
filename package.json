@@ -1,6 +1,6 @@
 {
     "name": "@eejit/eslint-config-typescript",
-    "version": "20.6.0",
+    "version": "21.0.0",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/Eejit43/eslint-config-typescript.git"
@@ -11,16 +11,16 @@
     "prettier": "@eejit/prettier-config",
     "dependencies": {
         "@eslint/js": "^10.0.1",
-        "@stylistic/eslint-plugin": "^5.10.0",
-        "@types/bun": "^1.4.4",
-        "@types/node": "^26.6.6",
-        "eslint": "^10.14.0",
-        "eslint-plugin-jsdoc": "^65.4.3",
+        "@stylistic/eslint-plugin": "^6.1.2",
+        "@types/bun": "^1.5.0",
+        "@types/node": "^26.6.12",
+        "eslint": "^10.17.0",
+        "eslint-plugin-jsdoc": "^65.12.2",
         "eslint-plugin-regexp": "^3.3.3",
-        "eslint-plugin-unicorn": "^79.0.0",
-        "typescript-eslint": "^8.72.1"
+        "eslint-plugin-unicorn": "^81.0.2",
+        "typescript-eslint": "^8.79.0"
     },
     "devDependencies": {
-        "@eejit/prettier-config": "^3.7.0"
+        "@eejit/prettier-config": "^3.8.0"
     }
 }
